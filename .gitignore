@@ -1,0 +1,70 @@
+# ─── Build output ─────────────────────────────────────────────────────
+bin/
+obj/
+publish/
+out/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+.dotnet/obj/
+.dotnet/bin/
+
+# Legacy / unused folders
+LabDemo/
+
+# ─── Environment & secrets ────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# Keep example env tracked
+!.env.example
+
+# ─── .NET / Visual Studio ─────────────────────────────────────────────
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+*.dll
+*.exe
+*.pdb
+*.cache
+project.lock.json
+project.fragment.lock.json
+
+# ─── NuGet ────────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# ─── IDE / editors ────────────────────────────────────────────────────
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.idea/
+*.sln.iml
+
+# User-specific launch settings
+Properties/launchSettings.json.user
+
+# ─── OS ───────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
